@@ -481,12 +481,23 @@ Curated from high-engagement X posts, showcasing Sora 2's diverse capabilities f
 
 ### Prompts by Category
 
-- [🌄 Hyperrealism & Landscapes](./prompts/hyperrealism-landscapes.md)
-- [🎨 Surreal & Imaginative](./prompts/surreal-imaginative.md)
-- [👤 Character-Driven Narratives](./prompts/character-narratives.md)
-- [🎭 Stylized & Animation](./prompts/stylized-animation.md)
-- [📜 Historical & Archival](./prompts/historical-archival.md)
-- [🎬 Cinematic & Director Styles](./prompts/cinematic-styles.md)
+#### 🎥 Community & Viral Content
+- [Sora 2 Viral Prompts](./prompts/sora2-viral-prompts.md) - Includes:
+  - 💪 Enhanced Physics
+  - 📺 Creative Advertising
+  - 🔄 Meta & Recursive Content
+  - 👤 Character & Cameo Features
+  - ✨ Transformation & Effects
+  - 🌈 Surreal & Imaginative
+  - 🎭 Style Parodies
+  - 😂 Absurd & Viral Humor
+  - 👻 Horror & CCTV Style
+  - 🎌 Anime & Japanese Style
+  - 📱 UGC & Product Content
+
+#### 🌍 Professional & Artistic
+- [🌄 Hyperrealism & Landscapes](./prompts/hyperrealism-landscapes.md) - Photorealistic scenes, nature, cityscapes
+- [📜 Official Prompts](./prompts/official-prompts.md) - OpenAI showcase examples and gold standards
 
 ## 📖 Prompt Engineering Guide
 

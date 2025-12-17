@@ -11,6 +11,10 @@ A collection of prompts that gained significant traction on social media followi
 - [Transformation & Effects](#transformation--effects)
 - [Surreal & Imaginative](#surreal--imaginative)
 - [Style Parodies](#style-parodies)
+- [Absurd & Viral Humor](#absurd--viral-humor)
+- [Horror & CCTV Style](#horror--cctv-style)
+- [Anime & Japanese Style](#anime--japanese-style)
+- [UGC & Product Content](#ugc--product-content)
 
 ---
 
@@ -252,6 +256,50 @@ Love Island reveal scene. A young woman sits on a plush villa sofa during a tens
 
 ---
 
+### Alien Beach Romance
+
+**Prompt:**
+```
+Two young adult human lovers walk hand-in-hand along an alien beach... (detailed planetary elements, cyberpunk style).
+```
+
+**Description:** Romantic alien moon walk with max duration and slow pacing.
+
+**Video Link:** [View](https://video.twimg.com/amplify_video/1999620553037217792/vid/avc1/320x580/lBEsR6eJVckOXXlE.mp4)
+
+**Viral Factor:** Sci-fi romance; atmospheric world-building; high bookmarks
+
+**Prompt Type:** Creative Exploration
+
+**Analysis:**
+- Combines romance with sci-fi elements
+- Cyberpunk aesthetic applied to natural settings
+- Demonstrates atmospheric scene creation
+- Effective use of detailed environmental descriptions
+
+---
+
+### Painter's Sketch World
+
+**Prompt:**
+```
+A Day Painted Quietly - Part 1: The Sketch World... (detailed scenes with color bleed effects).
+```
+
+**Description:** Surreal painter girl awakening a sketch world with artistic transformations.
+
+**Viral Factor:** Artistic narrative; unique visual concept; demonstrates creative storytelling
+
+**Prompt Type:** Creative Exploration
+
+**Analysis:**
+- Meta-artistic concept (art coming to life)
+- Color bleed effects create unique aesthetic
+- Narrative structure with clear progression
+- Demonstrates Sora 2's handling of abstract artistic concepts
+
+---
+
 ## Style Parodies
 
 ### South Park Episode
@@ -276,6 +324,52 @@ the gang discovers Waymo
 - Minimal prompt produces full narrative
 - Animation style consistency
 - Character voices and dialogue generation
+
+---
+
+### Retro Windows Software
+
+**Prompt:**
+```
+Nomad List program for Windows 3.11 for the 486DX2 PC (1995) 480i handheld crt footage.
+```
+
+**Description:** Retro Windows 3.11 application simulation with CRT screen effects.
+
+**Video Link:** [View](https://video.twimg.com/amplify_video/1974499681154576385/vid/avc1/490x270/KmKH7q5przmnNfbP.mp4)
+
+**Engagement:** 941 likes
+
+**Viral Factor:** Nostalgic tech recreation; accurate period details; appeals to retro computing enthusiasts
+
+**Prompt Type:** Precision Execution
+
+**Analysis:**
+- Specific technical specifications (Windows 3.11, 486DX2)
+- Era-appropriate visual style (480i, CRT footage)
+- Demonstrates understanding of historical UI/UX
+- Nostalgia factor combined with technical accuracy
+
+---
+
+### Noir Detective Cat
+
+**Prompt:**
+```
+A detective cat solving crimes in 1940s New York, noir film look.
+```
+
+**Description:** Feline detective in classic film noir style.
+
+**Viral Factor:** Genre mashup; animal character in serious setting; classic cinematography
+
+**Prompt Type:** Creative Exploration
+
+**Analysis:**
+- Genre specification ("noir film look") guides visual style
+- Animal protagonist in human role creates humor
+- Period setting (1940s) provides specific aesthetic
+- Demonstrates style transfer to unconventional subjects
 
 ---
 
@@ -321,6 +415,482 @@ the gang discovers Waymo
 6. **Go Meta**: Create content about creating content
 7. **Target Communities**: Specific audiences (gamers, marketers, educators)
 8. **Use Recognizable Styles**: Leverage well-known visual languages
+
+---
+
+## Absurd & Viral Humor
+
+### Police Chase with Ham Driver
+
+**Prompt:**
+```
+Body cam footage of a police officer pulling over a car with a bunch of sliced ham as the driver. After being questioned the ham drives away with the police officer trying to chase on foot (Shaky bodycam).
+```
+
+**Description:** Police chase with ham as driver; viral for absurdity and bodycam style.
+
+**Video Link:** [View](https://video.twimg.com/amplify_video/1973817099777912832/vid/avc1/320x466/lTAEW96bQZi11EK7.mp4)
+
+**Engagement:** 6,058 likes
+
+**Viral Factor:** Peak absurdist humor; familiar format subverted; relatable law enforcement aesthetic
+
+**Prompt Type:** Creative Exploration
+
+**Analysis:**
+- Bodycam POV creates authenticity
+- "Shaky" specification adds realism
+- Absurd subject matter contrasts with serious format
+- Sequential action (pullover → questioning → chase)
+
+---
+
+### Pikachu Traffic Stop
+
+**Prompt:**
+```
+Realistic body cam footage of a police officer pulling over a red Ferrari with Pikachu driving... (Pikachu speeds away).
+```
+
+**Description:** Pikachu as Ferrari driver in bodycam footage.
+
+**Video Link:** [View](https://video.twimg.com/amplify_video/1973779172750176256/vid/avc1/320x580/iyNNE9_vXZAT01IF.mp4)
+
+**Engagement:** 1,373 likes
+
+**Viral Factor:** Pop culture character in realistic scenario; luxury car contrast; humor
+
+**Prompt Type:** Creative Exploration
+
+**Analysis:**
+- Mixing animated character with photorealistic setting
+- Luxury vehicle adds to absurdity
+- Action sequence (pullover → escape)
+- Bodycam format provides authenticity
+
+---
+
+### Arresting Macaroni
+
+**Prompt:**
+```
+Bodycam footage of police handcuffing macaroni and cheese.
+```
+
+**Description:** Police arresting pasta in serious bodycam style.
+
+**Viral Factor:** Ultimate absurdist humor; food as criminal; format juxtaposition
+
+**Prompt Type:** Creative Exploration
+
+**Analysis:**
+- Minimal prompt with maximum absurdity
+- Bodycam format applied to impossible scenario
+- Tests Sora's understanding of physical impossibilities
+- Humor from serious treatment of ridiculous subject
+
+---
+
+### Canine TED Talk
+
+**Prompt:**
+```
+A dog doing a motivational speech to a crowd of other dogs, TED Talk stage.
+```
+
+**Description:** Dog delivering motivational speech on TED stage.
+
+**Viral Factor:** Animals in human contexts; inspirational parody; TED format recognition
+
+**Prompt Type:** Creative Exploration
+
+**Analysis:**
+- Style format recognition (TED Talk)
+- Audience composition (other dogs)
+- Human activity transposed to animals
+- Tests speech/gesture generation
+
+---
+
+### Raccoon Wedding
+
+**Prompt:**
+```
+Two raccoons getting married on a ring doorbell camera.
+```
+
+**Description:** Raccoon wedding captured on doorbell camera.
+
+**Viral Factor:** Wholesome absurdity; doorbell camera aesthetic; viral animal content
+
+**Prompt Type:** Creative Exploration
+
+**Analysis:**
+- Specific camera format (Ring doorbell)
+- Formal event with animal subjects
+- Tests understanding of ceremonies and rituals
+- Fixed camera perspective
+
+---
+
+### Celebrity Kindergarten
+
+**Prompt:**
+```
+Mark Cuban teaching a kindergarten class singing while dressed like Mr Rogers.
+```
+
+**Description:** Celebrity teaching kindergarten in costume.
+
+**Viral Factor:** Celebrity mashup; nostalgic reference; unexpected role reversal
+
+**Prompt Type:** Creative Exploration
+
+**Analysis:**
+- Real person reference (Mark Cuban)
+- Style reference (Mr Rogers costume)
+- Activity specification (teaching, singing)
+- Age-appropriate audience (kindergarten)
+
+---
+
+### Floating Doorbell Footage
+
+**Prompt:**
+```
+Realistic door camera footage of person floating back and forth…
+```
+
+**Description:** Person floating on doorbell camera footage.
+
+**Viral Factor:** Eerie surrealism; doorbell camera authenticity; paranormal aesthetic
+
+**Prompt Type:** Creative Exploration
+
+**Analysis:**
+- Fixed camera perspective (doorbell)
+- Impossible physics (floating)
+- Back-and-forth motion specification
+- Realistic style applied to surreal content
+
+---
+
+### Celebrity Shoplifting
+
+**Prompt:**
+```
+A famous celebrity shoplifting a convenience store, surveillance footage.
+```
+
+**Description:** Celebrity theft in CCTV style.
+
+**Viral Factor:** Taboo scenario; surveillance aesthetic; celebrity culture commentary
+
+**Prompt Type:** Creative Exploration
+
+**Analysis:**
+- Surveillance camera format
+- Celebrity recognition challenge
+- Controversial subject matter
+- Fixed camera, low quality aesthetic
+
+---
+
+### Historical Interruption
+
+**Prompt:**
+```
+Interrupting Paul Revere during his iconic speech.
+```
+
+**Description:** Historical parody with modern interruption.
+
+**Viral Factor:** Historical humor; anachronistic comedy; educational reference
+
+**Prompt Type:** Creative Exploration
+
+**Analysis:**
+- Historical figure recognition
+- Interruption as comedic device
+- Period setting vs. modern concept
+- Tests historical knowledge
+
+---
+
+### Custom Sphere Display
+
+**Prompt:**
+```
+Viewed from a helicopter, the Sphere in Las Vegas displays a {x}.
+```
+
+**Description:** Las Vegas Sphere with custom display content.
+
+**Viral Factor:** Recognizable landmark; customizable content; aerial perspective
+
+**Prompt Type:** Precision Execution
+
+**Analysis:**
+- Specific landmark (Las Vegas Sphere)
+- Helicopter perspective specified
+- Template format for custom content
+- Real-world location recreation
+
+---
+
+## Horror & CCTV Style
+
+### Gas Station Mutation
+
+**Prompt:**
+```
+CCTV security camera footage inside a dim late-night gas station... (customer mutates into multi-armed creature).
+```
+
+**Description:** Customer mutating into creature in gas station, CCTV style.
+
+**Video Link:** [View](https://video.twimg.com/amplify_video/1973993789036638209/vid/avc1/490x270/b9LI2BABrIMy7NCP.mp4)
+
+**Engagement:** 390 likes
+
+**Viral Factor:** Horror transformation; familiar setting made eerie; CCTV authenticity
+
+**Prompt Type:** Precision Execution
+
+**Analysis:**
+- CCTV format provides low-quality, grainy aesthetic
+- Gradual transformation (human → creature)
+- Late-night setting enhances horror atmosphere
+- Fixed camera perspective typical of security footage
+
+---
+
+### Assassin Thriller Trailer
+
+**Prompt:**
+```
+Create for me a trailer for a movie called "Fear in Paris" that follows a hooded assassin... (fast cuts, escalating chaos).
+```
+
+**Description:** Paris-set assassin thriller with escalating tension.
+
+**Video Link:** [View](https://video.twimg.com/ext_tw_video/1973289277141270529/pu/vid/avc1/490x270/GobGPLk61tyN_9xt.mp4)
+
+**Engagement:** 227 likes
+
+**Viral Factor:** Trailer format; cinematic tension; iconic location
+
+**Prompt Type:** Precision Execution
+
+**Analysis:**
+- Movie title specification sets tone
+- "Fast cuts" guides editing rhythm
+- "Escalating chaos" provides narrative arc
+- Location (Paris) provides atmospheric setting
+
+---
+
+## Anime & Japanese Style
+
+### Gender Transformation Anime
+
+**Prompt:**
+```
+アニメのエピソードを作って。男子高校生が妖怪によってぼよんぼよんの美少女に変えられる。あわてて、男子トイレに逃げ込み鏡をみて驚く。女の声で「嘘だろ、俺、女になってる！」　カットシーンなどをいれて、シリアスに
+```
+
+**Description:** Anime episode featuring gender transformation by yokai spirit.
+
+**Video Link:** [View](https://video.twimg.com/amplify_video/1974485021999382529/vid/avc1/490x270/OcyQbZod2ispBKyL.mp4)
+
+**Engagement:** 5,665 likes
+
+**Viral Factor:** Popular anime trope; emotional reactions; Japanese cultural elements
+
+**Prompt Type:** Precision Execution
+
+**Analysis:**
+- Japanese language prompt
+- Specific dialogue included ("嘘だろ、俺、女になってる！")
+- Sequential scene structure (transformation → bathroom → mirror → realization)
+- "Serious" tone specification balances comedic premise
+- Tests cultural understanding and style replication
+
+---
+
+### Japanese Fashion Shoot
+
+**Prompt (YAML format):**
+```yaml
+Title: "日本の女性ファッション誌の撮影現場"
+Scenes with dialogue and effects (e.g., 0s-3s: Photographer shooting model).
+```
+
+**Description:** Structured fashion photography session with Japanese magazine aesthetics.
+
+**Video Link:** [View](https://video.twimg.com/amplify_video/1974845757858672640/vid/avc1/320x580/M5s71rM7n7Sj6whn.mp4)
+
+**Engagement:** 1,820 likes
+
+**Viral Factor:** Structured format; behind-the-scenes appeal; fashion industry insight
+
+**Prompt Type:** Precision Execution
+
+**Analysis:**
+- YAML format for structured control
+- Timeline-based scene specification
+- Japanese fashion magazine aesthetic
+- Behind-the-scenes documentary style
+- Demonstrates advanced prompt structuring
+
+---
+
+### Mecha Battle Trailer
+
+**Prompt:**
+```
+Create for me an anime trailer for a movie called "WHITE WEAPON" about a colossal Mecha White Tiger... (fast cuts, progression from awakening to chaos).
+```
+
+**Description:** Epic mecha tiger battle anime trailer.
+
+**Video Link:** [View](https://video.twimg.com/ext_tw_video/1973783785821917186/pu/vid/avc1/490x270/Ezl0bTSFpN6WWhrS.mp4)
+
+**Engagement:** 349 likes
+
+**Viral Factor:** Mecha genre popularity; dramatic scale; action-packed sequences
+
+**Prompt Type:** Precision Execution
+
+**Analysis:**
+- Movie title provides branding
+- Scale specification ("colossal")
+- Character design (White Tiger mecha)
+- Narrative arc (awakening → chaos)
+- Trailer editing style (fast cuts)
+
+---
+
+### Time-Travel Nobunaga Trailer
+
+**Prompt:**
+```
+テーマ: ある日突然、戦国時代の本能寺の変から現代にタイムスリップした織田信長が政治家として成功する話... (movie trailer style).
+```
+
+**Description:** Time-traveling Oda Nobunaga becomes modern politician - trailer format.
+
+**Video Link:** [View](https://video.twimg.com/amplify_video/1974716241370918912/vid/avc1/320x580/ZgccZ-VCoUb3BlyP.mp4)
+
+**Engagement:** 347 likes
+
+**Viral Factor:** Historical figure in modern context; Japanese history knowledge; creative premise
+
+**Prompt Type:** Creative Exploration
+
+**Analysis:**
+- Specific historical event reference (本能寺の変)
+- Historical figure (Oda Nobunaga)
+- Time travel concept
+- Modern profession (politician)
+- Trailer format specification
+
+---
+
+## UGC & Product Content
+
+### Protein Bar Testimonial
+
+**Prompt:**
+```
+9:16 vertical handheld shot, natural lighting, female creator in kitchen holding [brand] protein bar... (timeline with hook).
+```
+
+**Description:** UGC-style product testimonial with authentic creator aesthetic.
+
+**Video Link:** [View](https://video.twimg.com/amplify_video/1978106648347426816/vid/avc1/480x270/U8dColV2s2pdrCWl.mp4)
+
+**Engagement:** 892 likes
+
+**Viral Factor:** UGC format; marketing application; authentic testimonial style
+
+**Prompt Type:** Precision Execution
+
+**Analysis:**
+- Aspect ratio specification (9:16 vertical)
+- Camera style (handheld)
+- Lighting direction (natural)
+- Setting specification (kitchen)
+- Timeline structure for content pacing
+- Demonstrates commercial viability
+
+---
+
+## Advanced Techniques
+
+### Narrative with Cuts
+
+**Prompt:**
+```
+A man speaks to a horse... [CUT TO] Aerial shot - The horse bolts... (precipice halt).
+```
+
+**Description:** Dramatic horse escape with explicit cut instructions.
+
+**Viral Factor:** Cinematic storytelling; editing control; dramatic tension
+
+**Prompt Type:** Precision Execution
+
+**Analysis:**
+- Explicit scene transition ([CUT TO])
+- Camera change specification (aerial shot)
+- Action sequence (speaking → bolting → halting)
+- Location element (precipice)
+- Demonstrates editorial control
+
+---
+
+### Voiceover Recording Hack
+
+**Prompt:**
+```
+The setting is a professional voiceover recording booth... A voiceover actress who sounds like Galadriel... (narrate fantasy intro).
+```
+
+**Description:** Recording booth setting to generate clean narration audio.
+
+**Viral Factor:** Audio generation hack; professional sound quality; creative workaround
+
+**Prompt Type:** Precision Execution
+
+**Analysis:**
+- Setting provides audio context (recording booth)
+- Voice reference (Galadriel)
+- Content specification (fantasy intro narration)
+- Demonstrates audio quality optimization technique
+- Meta approach to clean audio generation
+
+---
+
+### Solarpunk Group Scene
+
+**Prompt:**
+```
+A diverse group of high school–age teens relax in a lush solarpunk city park... (alien cat approaches).
+```
+
+**Description:** Teens and alien cat in futuristic solarpunk setting.
+
+**Viral Factor:** Genre-specific aesthetic; diverse cast; sci-fi slice-of-life
+
+**Prompt Type:** Creative Exploration
+
+**Analysis:**
+- Style specification (solarpunk)
+- Age group (high school teens)
+- Diversity mention for varied representation
+- Unexpected element (alien cat)
+- Environmental detail (lush city park)
 
 ---
 
