@@ -544,6 +544,9 @@ Based on community analysis of 32+ experiments:
 - [Prompt Sora Community](https://prompts-sora.com/)
 - [Sora Prompt Engineering Guide](https://www.promptingguide.ai/models/sora)
 
+### Prompt Tools
+- [TubePrompter](https://tubeprompter.com/) - Convert any video into AI-ready prompts for Sora, Midjourney, Runway, and more. Analyzes visual elements, composition, lighting, and artistic style using computer vision.
+
 ### Related Repositories
 - [awesome-sora-prompts](https://github.com/xjpp22/awesome--sora-prompts)
 - [Awesome-Open-AI-Sora](https://github.com/Curated-Awesome-Lists/Awesome-Open-AI-Sora)
